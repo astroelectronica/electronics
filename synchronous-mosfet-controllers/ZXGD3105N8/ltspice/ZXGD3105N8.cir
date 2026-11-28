@@ -1,0 +1,11 @@
+.title KiCad schematic
+.include "DMN6017SK3.spice.txt"
+.include "ZXGD3105N8.spice.txt"
+R101 /OUT /REF 4.3k
+R102 /OUT /BIAS 9.6k
+XU101 /OUT unconnected-_U101-NC-Pad2_ /BIAS /GND_ISO /REF unconnected-_U101-NC-Pad6_ /GND_LOAD /GATE ZXGD3105
+XU102 /GND_ISO /GATE /GND_LOAD DMN6017SK3
+C101 /OUT /GND_LOAD 100u
+R104 /OUT /GND_LOAD 20
+R103 /GND_LOAD 0 10
+.end
