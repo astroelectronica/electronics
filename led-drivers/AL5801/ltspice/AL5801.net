@@ -1,0 +1,36 @@
+*LTspice
+*
+*AL5801
+*100V Adjustable Current Sink Linear LED Driver
+*AE01003581
+*
+*netlist
+.include AL5801.cir
+*
+*params
+*
+.param VSOURCE=12
+.param VPUL=5
+.param ILED=40mA
+.param VRSET=0.56
+.param REXT=VRSET/ILED
+.param RBIAS=(VSOURCE-3.75)/0.1m
+.param RIN=10K
+.param RREF=10K
+*
+.param FREQ=500
+.param PERCENT=50
+.param DELAY=0
+.param REPEAT=3
+.param TR=100n
+.param TF=100n
+*
+.param CYCLE=1/FREQ
+.param X_BASE=(CYCLE*REPEAT)+DELAY
+.param DUTY=(PERCENT/100)*CYCLE
+*
+*transient response
+.tran 0 {X_BASE} 0 uic startup
+*
+*.backanno
+*.op
