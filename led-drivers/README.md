@@ -6,6 +6,7 @@ A buck LED driver is a highly efficient step-down DC-DC converter designed to de
 
 | ID | MPN | Description |
 |---|---|---|
+| AE01003581 | [AL5801](https://github.com/astroelectronica/electronics/tree/main/led-drivers/AL5801) | 100V adjustable current sink linear LED driver |
 | AE01003582 | [AL5802](https://github.com/astroelectronica/electronics/tree/main/led-drivers/AL5802) | 30V adjustable current sink linear LED driver |
 | AE01003805 | [AL8805](https://github.com/astroelectronica/electronics/tree/main/led-drivers/AL8805) | High efficiency 36V/1A buck led driver |
 | AE01003806 | [AL8806](https://github.com/astroelectronica/electronics/tree/main/led-drivers/AL8806) | High efficiency 36V/1.5A buck led driver |
