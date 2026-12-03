@@ -1,4 +1,4 @@
-\# AL5802
+# AL5802
 
 30V Adjustable Current Sink Linear LED Driver
 
