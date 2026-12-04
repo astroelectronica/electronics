@@ -1,0 +1,28 @@
+*
+*RBIAS
+.meas V_EN find V(/en) when time=3.5m
+.meas V_RBIAS find V(vcc,/en) when time=3.5m
+.meas I_RBIAS find I(R4) when time=3.5m
+.meas P_RBIAS param (V_RBIAS)*(I_RBIAS)
+.meas RBIAS param (V_RBIAS)/(I_RBIAS)
+*
+*REXT
+.meas V_FB find V(/fb) when time=3.5m
+.meas I_REXT find I(R1) when time=3.5m
+.meas P_REXT param (V_FB)*(I_REXT)
+.meas REXT param (V_FB)/(I_REXT)
+*
+*1 LED
+.meas V_D1 find V(vcc,/LD1) when time=3.5m
+.meas I_D1 find I(D1) when time=3.5m
+.meas P_D1 param (V_D1)*(I_D1)
+*
+*LOAD
+.meas V_LOAD find V(vcc,/out) when time=3.5m
+.meas I_LOAD find I(D1) when time=3.5m
+.meas P_LOAD param (V_LOAD)*(I_LOAD)
+*
+*SOURCE
+.meas I_SOURCE find -I(V2) when time=3.5m
+.meas P_SOURCE param -I(V2)*V(vcc)
+*
